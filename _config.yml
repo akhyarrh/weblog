@@ -22,7 +22,7 @@ author:
   name: Akhyar RH
   #email: "akhyarrh@gmail.com"
   # https://github.com/jekyll/jekyll-seo-tag/blob/master/docs/advanced-usage.md#setting-author-url
-  url: 'https://twitter.com/akhyarrh'  
+  url: 'https://github.com/akhyarrh'  
   
 # ignore minima's default config
 # expect chaos
@@ -48,14 +48,14 @@ locale: id_ID
 language: id-ID
 
 # used by jekyll-seo-tag
-twitter:
-  username: akhyarrh
+#twitter:
+#  username: akhyarrh
 
 # used by jekyll-seo-tag
 social:
   name: Akhyar RH
   links:
-    - 'https://twitter.com/akhyarrh'
+    #- 'https://twitter.com/akhyarrh'
     - 'https://github.com/akhyarrh'
 
 # site verification
@@ -144,7 +144,7 @@ commonmark:
   options: [SMART, FOOTNOTES, UNSAFE]
   extensions: [table, strikethrough, autolink]
 
-jekyll-mentions: 'https://twitter.com'
+#jekyll-mentions: 'https://twitter.com'
 
 # jekyll-og image
 #og_image:
